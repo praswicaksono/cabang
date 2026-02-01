@@ -1,0 +1,23 @@
+{
+  "name": "cabang",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build --compile index.ts --outfile dist/cabang",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\" index.ts",
+    "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.ts\" index.ts"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "^3.3.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
